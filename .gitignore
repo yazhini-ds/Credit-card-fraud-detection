@@ -1,0 +1,5 @@
+.env
+data/creditcard.csv
+model/*.joblib
+__pycache__/
+venv/
